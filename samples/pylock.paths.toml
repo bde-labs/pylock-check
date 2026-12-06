@@ -1,0 +1,32 @@
+lock-version = "1.0"
+created-by = "example-tool"
+
+[[packages]]
+name = "example-two"
+version = "0.5.1"
+
+[[packages.wheels]]
+name = "example_two-0.5.1-py3-none-any.whl"
+path = "../wheels/example_two-0.5.1-py3-none-any.whl"
+
+[packages.wheels.hashes]
+sha512 = "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd"
+
+[[packages]]
+name = "example-url"
+version = "2.0"
+
+[[packages.wheels]]
+name = "example_url-2.0-py3-none-any.whl"
+url = "https://deploy:s3cr3t@192.0.2.10/example_url.whl"
+
+[packages.wheels.hashes]
+sha256 = "abababababababababababababababababababababababababababababababab"
+
+[[packages.wheels]]
+name = "example_url-2.0-py2-none-any.whl"
+url = "file:///tmp/example_url.whl"
+
+[packages.wheels.hashes]
+sha256 = "abababababababababababababababababababababababababababababababab"
+
