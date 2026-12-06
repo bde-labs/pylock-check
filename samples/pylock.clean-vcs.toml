@@ -1,0 +1,17 @@
+lock-version = "1.0"
+created-by = "example-tool"
+
+[[packages]]
+name = "example-vcs"
+
+[packages.vcs]
+type = "git"
+url = "https://git.example.com/example-vcs.git"
+commit-id = "0123456789abcdef0123456789abcdef01234567"
+
+[[packages]]
+name = "example-dir"
+
+[packages.directory]
+path = "./example-dir"
+

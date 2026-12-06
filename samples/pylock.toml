@@ -1,0 +1,36 @@
+lock-version = "1.0"
+created-by = "example-tool"
+
+[[packages]]
+name = "example-lib"
+version = "1.2.0"
+
+[packages.sdist]
+name = "example_lib-1.2.0.tar.gz"
+url = "https://files.example.com/example_lib-1.2.0.tar.gz"
+size = 12345
+upload-time = 2026-01-02T03:04:05Z
+
+[packages.sdist.hashes]
+sha256 = "abababababababababababababababababababababababababababababababab"
+
+[[packages.wheels]]
+name = "example_lib-1.2.0-py3-none-any.whl"
+url = "https://files.example.com/example_lib-1.2.0-py3-none-any.whl"
+size = 23456
+upload-time = 2026-01-02T03:04:06+00:00
+
+[packages.wheels.hashes]
+sha256 = "abababababababababababababababababababababababababababababababab"
+
+[[packages]]
+name = "example-two"
+version = "0.5.1"
+
+[[packages.wheels]]
+name = "example_two-0.5.1-py3-none-any.whl"
+path = "./wheels/example_two-0.5.1-py3-none-any.whl"
+
+[packages.wheels.hashes]
+sha512 = "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd"
+
